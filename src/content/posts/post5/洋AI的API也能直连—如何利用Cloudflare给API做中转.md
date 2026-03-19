@@ -1,6 +1,6 @@
 ---
 title: 洋 AI 的 API 也能直连——如何利用 Cloudflare 给 API 做中转
-published: 2026-3-16
+published: 2026-03-16
 description: '如何利用 Cloudflare 的服务器做中转服务器，并利用一个已购买的域名来防止 Cloudflare 默认分配的 *.workers.dev 域名在国内地区被 DNS 污染'
 image: ''
 tags: [Tutorials, Cloudflare, Reverse Proxy, API Proxy, LLM]
